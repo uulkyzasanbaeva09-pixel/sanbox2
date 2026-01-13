@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+authx
+sqlalchemy
+email-validator
+pydantic
+passlib
+requests

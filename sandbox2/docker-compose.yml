@@ -1,0 +1,14 @@
+
+services:
+  web:
+    build: .
+    container_name: sandbox_web
+    environment:
+      DATABASE_URL: sqlite:///users.bd
+      DEBUG: "True"
+    volumes:
+      - ./:/app
+      - ./data:/app/data
+    ports: 
+      - "8000:8000"
+    restart: always

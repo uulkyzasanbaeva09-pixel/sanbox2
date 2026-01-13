@@ -1,0 +1,973 @@
+* {
+	padding: 0px;
+	margin: 0px;
+	border: none;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+
+a, a:link, a:visited  {
+    text-decoration: none;
+}
+
+a:hover  {
+    text-decoration: none;
+}
+
+
+aside, nav, footer, header, section, main {
+	display: block;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+    font-size: inherit;
+	font-weight: inherit;
+}
+
+ul, ul li {
+	list-style: none;
+}
+
+img {
+	vertical-align: top;
+}
+
+img, svg {
+	max-width: 100%;
+	height: auto;
+}
+
+address {
+  font-style: normal;
+}
+
+
+input, textarea, button, select {
+	font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+    background-color: transparent;
+}
+
+input::-ms-clear {
+	display: none;
+}
+
+button, input[type="submit"] {
+    display: inline-block;
+    box-shadow: none;
+    background-color: transparent;
+    background: none;
+    cursor: pointer;
+}
+
+input:focus, input:active,
+button:focus, button:active {
+    outline: none;
+}
+
+button::-moz-focus-inner {
+	padding: 0;
+	border: 0;
+}
+
+label {
+	cursor: pointer;
+}
+
+legend {
+	display: block;
+}
+
+input[type='file'] {
+	max-width: 100%;
+}
+
+@media (min-width:320px) {
+    body {
+        background-color: rgba(27, 25, 25, 1);
+        overflow-y: hidden;
+        overflow-x: hidden;
+    }
+    .main{
+        width:393px;
+        position: relative;
+        height:852px;
+    }
+    .header{
+        position: relative;
+        border-bottom: 1px solid white;
+        background-color:rgba(27, 25, 25, 1);
+        width: 393px;
+        height: 45px;
+    }
+    .logo-logo10{
+        font-family: "Oswald", sans-serif;
+        line-height: 94%;
+        margin-left: 7px;
+        font-size: 12px;
+        cursor: pointer;
+        width: 48px;
+        height: 38px;
+        font-weight: bold;
+    }
+    .logo6 {
+        position: relative;
+        color: rgba(84, 80, 80, 1);
+        top: 7px;
+    }
+    .logo4{
+        position: relative;
+        top: 8px;
+        word-spacing: 2px;
+        color: rgb(255, 255, 255);
+    }
+    .list{
+        text-decoration: none;
+        color: white;
+        font-family: "Oswald", sans-serif;
+    }
+    .cool{
+        font-size: 12px;
+        font-weight: bold;
+        color:white;
+        margin-left: 12px;
+        left: 140px;
+        top: -30px;
+        line-height: 94%;
+        position: relative;
+        display: inline;
+    }
+    .cool:hover{
+        text-decoration: underline;
+    }
+    .logo1{
+        position: relative;
+        top: -35px;
+        left: 158px;
+    }
+    .logo2{
+        display: none;
+    }
+    .logo3{
+        display: none;
+    }
+    .mu{
+        background-color: rgba(73, 70, 70, 0.3);
+        border: 1px solid white;
+        position: absolute;
+        margin-left: 14px;
+        top: 98px;
+        width: 362px;
+        height: 715px;
+    }
+    .tex1{
+        font-family: "Oswald", sans-serif;
+        color: white;
+        font-weight: medium;
+        position: relative;
+        word-spacing: 12px;
+        left: 20px;
+        top: 24px;
+        font-size: 36px;
+    }
+    .tex2{
+        font-family: "Oswald", sans-serif;
+        color: white;
+        position: relative;
+        top: 42px;
+        left: 79px;
+        word-spacing: 5px;
+        font-weight: medium;
+        font-size: 24px;
+    }
+    .obt{
+        font-family: "Oswald", sans-serif;
+        background-color: #494646;
+        font-weight: medium;
+        margin-left: 80px;
+        font-size: 13px;
+    }
+    .name{
+        color: white;
+        border: 1px solid white;
+        position: relative;
+        background-color: #393838;
+        top: 95px;
+        width: 205px;
+        height: 40px;
+    }
+    .mail{
+        position: relative;
+        color: white;
+        border: 1px solid white;
+        position: relative;
+        background-color: #393838;
+        top: 125px;
+        width: 205px;
+        height: 40px;
+    }
+    .pass{
+        position: relative;
+        top: 154px;
+        width: 205px;
+        height: 40px;
+        color: white;
+        border: 1px solid white;
+        background-color: #393838;
+    }
+    .pass2{
+        position: relative;
+        left: -32px;
+        top: 156px;
+        transform: translateY(-50%);
+        cursor: pointer;
+        color: white;
+    }
+    .pass3{
+        position: relative;
+        top: 176px;
+    }
+    .pass1{
+        position: relative;
+        top: 176px;
+        width: 205px;
+        height: 40px;
+        color: white;
+        border: 1px solid white;
+        background-color: #393838;
+    }
+    .mu1{
+        position: relative;
+        top: 208px;
+        font-size: 16px;
+        font-family: "Fira Sans Condensed", sans-serif;
+        text-align: center;
+    }
+    .tum{
+        color: white;
+    }
+    .tul{
+        color: #97BEFD;
+    }
+    .tul:hover{
+        color: #6d8fc7;
+    }
+    .mu2{
+        position: relative;
+        top: 350px;
+        right: 20px;
+        font-size: 20px;
+        font-family: "Fira Sans Condensed", sans-serif;
+        margin-left: 93px;
+    }
+    .tum1{
+        color: white;
+    }
+    .tul1{
+        color: #97BEFD;
+    }
+    .tul1:hover{
+        color: #6d8fc7;
+    }
+    .btn{
+        text-align: center;
+        font-family: "Oswald", sans-serif;
+        background-color: #494646;
+        font-weight: medium;
+        width: 205px;
+        color: white;
+        margin-left: 70px;
+        position: relative;
+        top: 230px;
+        height: 40px;
+        border: 1px solid white;
+    }
+    .btn:active{
+        background-color: #393838;
+    }
+    .btn:hover{
+        text-decoration: underline;
+    }
+    
+    .strength-indicator {
+        position: relative;
+        margin-top: 5px;
+        top:155px;
+        height: 4px;
+        width: 205px;
+        margin-left: 157px;
+        overflow: hidden;
+        border-radius: 2px;
+    }
+    
+    .strength-bar {
+        height: 100%;
+        width: 0;
+        transition: width 0.3s ease, background-color 0.3s ease;
+    }
+    
+    .strength-bar.weak {
+        background-color: #ff4d4d;
+    }
+    
+    .strength-bar.medium {
+        background-color: #ffa64d;
+    }
+    
+    .strength-bar.strong {
+        background-color: #4caf50;
+    }
+}
+
+@media (min-width:768px){
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background-color: rgba(27, 25, 25, 1);
+    }
+    .main{
+        width:768px;
+        position: relative;
+        height:800px;
+    }
+    .header{
+        position: relative;
+        border-bottom: 1px solid white;
+        background-color:rgba(27, 25, 25, 1);
+        width: 1130px;
+        height: 58px;
+    }
+    .logo-logo10{
+        margin-left: 10px;
+        line-height: 1;
+        cursor: pointer;
+    }
+    .logo6 {
+        position: relative;
+        font-family: "Oswald", sans-serif;
+        color: rgba(84, 80, 80, 1);
+        width: 48px;
+        top: 7px;
+        font-size: 12px;
+        font-weight: bold;
+        height: 38px;
+    }
+    .logo4{
+        position: relative;
+        top: 3px;
+        font-family: "Oswald", sans-serif;
+        color: rgb(255, 255, 255);
+        width: 48px;
+        font-size: 12px;
+        font-weight: bold;
+        height: 38px;
+    }
+    .list{
+        text-decoration: none;
+        color: white;
+        font-family: "Oswald", sans-serif;
+    }
+    .cool{
+        font-size: 20px;
+        font-weight: bold;
+        color:white;
+        margin-left: 62px;
+        top: -25px;
+        height: 19px;
+        line-height: 94%;
+        left: 560px;
+        position: relative;
+        display: inline;
+    }
+    .cool:hover{
+        text-decoration: underline;
+    }
+    .logo1{
+        position: relative;
+        top: -35px;
+        left: 630px;
+    }
+    .logo2{
+        color: rgba(84, 80, 80, 1);
+        position: relative;
+        display: flex;
+        top: 145px;
+        font-size: 128px;
+        font-weight: bold;
+        left: 630px;
+        font-family: "Oswald", sans-serif;
+    }
+    .logo3{
+        position: absolute;
+        display: flex;
+        top: 243px;
+        font-size: 128px;
+        font-weight: bold;
+        line-height: 0.9;
+        font-family: "Oswald", sans-serif;
+        left: 631px;
+        color:white;
+    }
+    .mu{
+        background-color: rgba(73, 70, 70, 0.3);
+        border: 1px solid white;
+        bottom: 96px;
+        position: absolute;
+        margin-left: 50px;
+        width: 529px;
+        height: 553px;
+    }
+    .tex1{
+        font-family: "Oswald", sans-serif;
+        color: white;
+        font-weight: medium;
+        letter-spacing: 1px;
+        position: relative;
+        bottom: -7px;
+        word-spacing: 5px;
+        left:62px;
+        width: 446px;
+        font-size: 48px;
+        height: 44px;
+    }
+    .tex2{
+        font-family: "Oswald", sans-serif;
+        color: white;
+        position: relative;
+        bottom: -38px;
+        left:163px;
+        word-spacing: 5px;
+        font-weight: medium;
+        width: 195px;
+        font-size: 24px;
+        height: 23px;
+    }
+    .obt{
+        font-family: "Oswald", sans-serif;
+        background-color: #494646;
+        font-weight: medium;
+        margin-left: 157px;
+        font-size: 13px;
+    }
+    .name{
+        width: 205px;
+        color: white;
+        height: 40px;
+        border: 1px solid white;
+        position: relative;
+        background-color: #393838;
+        top: 95px;
+    }
+    .mail{
+        position: relative;
+        width: 205px;
+        color: white;
+        height: 40px;
+        border: 1px solid white;
+        position: relative;
+        background-color: #393838;
+        top: 125px;
+    }
+    .pass{
+        width: 205px;
+        position: relative;
+        top: 154px;
+        color: white;
+        height: 40px;
+        border: 1px solid white;
+        background-color: #393838;
+    }
+    .pass2{
+        position: relative;
+        left: -32px;
+        top: 156px;
+        transform: translateY(-50%);
+        cursor: pointer;
+        color: white;
+    }
+    .pass3{
+        position: relative;
+        top: 176px;
+    }
+    .pass1{
+        position: relative;
+        top: 176px;
+        width: 205px;
+        color: white;
+        height: 40px;
+        border: 1px solid white;
+        background-color: #393838;
+    }
+    .mu1{
+        position: relative;
+        top: 208px;
+        left: 2px;
+        font-size: 14px;
+        font-family: "Fira Sans Condensed", sans-serif;
+        text-align: center;
+    }
+    .tum{
+        color: white;
+    }
+    .tul{
+        color: #97BEFD;
+    }
+    .tul:hover{
+        color: #6d8fc7;
+    }
+    .mu2{
+        position: relative;
+        top: 239px;
+        left: -1px;
+        font-size: 20px;
+        font-family: "Fira Sans Condensed", sans-serif;
+        margin-left: 41px;
+    }
+    .tum1{
+        color: white;
+    }
+    .tul1{
+        color: #97BEFD;
+    }
+    .tul1:hover{
+        color: #6d8fc7;
+    }
+    .btn{
+        text-align: center;
+        font-family: "Oswald", sans-serif;
+        background-color: #494646;
+        font-weight: medium;
+        width: 205px;
+        color: white;
+        margin-left: 302px;
+        position: relative;
+        top: 205px;
+        height: 40px;
+        border: 1px solid white;
+    }
+    .btn:active{
+        background-color: #393838;
+    }
+    .btn:hover{
+        text-decoration: underline;
+    }
+    
+    .strength-indicator {
+        position: relative;
+        margin-top: 5px;
+        top:155px;
+        height: 4px;
+        width: 205px;
+        margin-left: 157px;
+        overflow: hidden;
+        border-radius: 2px;
+    }
+    
+    .strength-bar {
+        height: 100%;
+        width: 0;
+        transition: width 0.3s ease, background-color 0.3s ease;
+    }
+    
+    .strength-bar.weak {
+        background-color: #ff4d4d;
+    }
+    
+    .strength-bar.medium {
+        background-color: #ffa64d;
+    }
+    
+    .strength-bar.strong {
+        background-color: #4caf50;
+    }
+}
+@media (min-width:1024px){
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background-color: rgba(27, 25, 25, 1);
+    }
+    .main{
+        width:1024px;
+        position: relative;
+        height:800px;
+    }
+    .header{
+        position: relative;
+        border-bottom: 1px solid white;
+        background-color:rgba(27, 25, 25, 1);
+        width: 1200px;
+        height: 58px;
+    }
+}
+@media (min-width:1440px){
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgba(27, 25, 25, 1);
+}
+.main{
+    width:1200px;
+    position: relative;
+    height:800px;
+}
+header.header{
+    width: 1200px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    font-family: 'Oswald', sans-serif;
+    margin:0 auto;
+    font-size: 20px;
+    margin-left: 20px;
+    position: relative;
+    background-color:rgba(27, 25, 25, 1);
+    border-bottom: none;
+}
+ header.header::after {
+  content: '';
+  position: absolute;
+  bottom: -10px; 
+  left: -15px;
+  width: 1200px;
+  height: 1px;
+  background-color: white;
+}
+.header-left{
+    display: flex;
+    align-items: center;
+}
+.header-container{
+    width: 48px;
+    height: 38px;
+    position: absolute;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color:#fff;
+    font-family: 'Oswald', sans-serif;
+}
+.header-container:hover{
+    background-color: rgba(255,255,255, 0.1);
+}
+.header-container span{
+    display: block;
+    font-size: 10px;
+    line-height: 1;
+    margin: 0;
+    padding: 0;
+    left:4px;
+    position: absolute;
+        font-family: 'Oswald', sans-serif;
+
+}
+.main-text1{
+    position: absolute;
+    top:22px;
+    left:-5px;
+    font-size: 12px;
+    font-weight: 500;
+    color:#545050;
+    line-height: 1;
+    margin: 0;
+    padding: 0;
+        font-family: 'Oswald', sans-serif;
+
+}
+.main-text2{
+    position: absolute;
+    top:33px;
+    left:-5px;
+    font-size: 12px;
+    font-weight: 600;
+    color:#fff;
+   line-height: 1;
+   margin: 0;
+   position: 0;
+       font-family: 'Oswald', sans-serif;
+
+}
+.main-text3{
+    position: absolute;
+    top:44px;
+    left:-5px;
+    font-size: 12px;
+    font-weight: 600;
+    color:#fff;
+    line-height: 1;
+    margin: 0;
+    position: 0;
+    font-family: 'Oswald', sans-serif;
+
+}
+.header-right{
+    display: flex;
+    align-items: center;
+    gap:24px;
+}
+.nav1{
+    display: flex;
+    gap:100px;
+}
+.nav2{
+    color:#fff;
+    font-size: 20px;
+    font-weight: 800;
+    height: 40px;
+    text-decoration: none;
+     transition: opacity 0.3s ease;
+         font-family: 'Oswald', sans-serif;
+
+}
+.nav2:hover{
+text-decoration: underline;
+transition: all 0.3s ease;
+}
+.text {
+  position: relative;
+  top:18px;
+  left: 19px; 
+      font-family: 'Oswald', sans-serif;
+
+}
+.text1 {
+  position: relative;
+  left: -18px;
+  top:18px; 
+      font-family: 'Oswald', sans-serif;
+
+}
+.text2 {
+  position: relative;
+  top:18px;
+  left: -56px; 
+      font-family: 'Oswald', sans-serif;
+
+}
+.profile{
+    width: 60px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+.profile:hover{
+    opacity: 0.8;
+}
+.profile-icon{
+    width: 30px;
+    height: 30px;
+    margin-left: -5px;
+    background-image: url("./image/Profile (1).png");
+    background-position: center;
+ margin-top:25px;
+}
+.logo2{
+    color: rgba(84, 80, 80, 1);
+    position: relative;
+    display: flex;
+    top: 145px;
+    font-size: 128px;
+    font-weight: bold;
+    left: 698px;
+    font-family: "Oswald", sans-serif;
+}
+.logo3{
+    position: absolute;
+    display: flex;
+    top: 243px;
+    font-size: 128px;
+    font-weight: bold;
+    line-height: 0.9;
+    font-family: "Oswald", sans-serif;
+    left: 699px;
+    color:white;
+}
+.mu{
+    background-color: rgba(73, 70, 70, 0.3);
+    border: 1px solid white;
+    bottom: 96px;
+    position: absolute;
+    margin-left: 113px;
+    width: 529px;
+    height: 553px;
+}
+.tex1{
+    font-family: "Oswald", sans-serif;
+    color: white;
+    font-weight: medium;
+    letter-spacing: 1px;
+    position: relative;
+    bottom: -7px;
+    word-spacing: 5px;
+    left:62px;
+    width: 446px;
+    font-size: 48px;
+    height: 44px;
+}
+.tex2{
+    font-family: "Oswald", sans-serif;
+    color: white;
+    position: relative;
+    bottom: -38px;
+    left:163px;
+    word-spacing: 5px;
+    font-weight: medium;
+    width: 195px;
+    font-size: 24px;
+    height: 23px;
+}
+.obt{
+    font-family: "Oswald", sans-serif;
+    background-color: #494646;
+    font-weight: medium;
+    margin-left: 157px;
+    font-size: 13px;
+}
+.name{
+    width: 205px;
+    color: white;
+    height: 40px;
+    border: 1px solid white;
+    position: relative;
+    background-color: #393838;
+    top: 95px;
+}
+.mail{
+    position: relative;
+    width: 205px;
+    color: white;
+    height: 40px;
+    border: 1px solid white;
+    position: relative;
+    background-color: #393838;
+    top: 125px;
+}
+.pass{
+    width: 205px;
+    position: relative;
+    top: 154px;
+    color: white;
+    height: 40px;
+    border: 1px solid white;
+    background-color: #393838;
+}
+.pass2{
+    position: relative;
+    left: -32px;
+    top: 156px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: white;
+}
+.pass3{
+    position: relative;
+    top: 176px;
+}
+.pass1{
+    position: relative;
+    top: 176px;
+    width: 205px;
+    color: white;
+    height: 40px;
+    border: 1px solid white;
+    background-color: #393838;
+}
+.mu1{
+    position: relative;
+    top: 208px;
+    left: 2px;
+    font-size: 14px;
+    font-family: "Fira Sans Condensed", sans-serif;
+    text-align: center;
+}
+.tum{
+    color: white;
+}
+.tul{
+    color: #97BEFD;
+}
+.tul:hover{
+    color: #6d8fc7;
+}
+.mu2{
+    position: relative;
+    top: 239px;
+    left: -1px;
+    font-size: 20px;
+    font-family: "Fira Sans Condensed", sans-serif;
+    margin-left: 41px;
+}
+.tum1{
+    color: white;
+}
+.tul1{
+    color: #97BEFD;
+}
+.tul1:hover{
+    color: #6d8fc7;
+}
+.btn{
+    text-align: center;
+    font-family: "Oswald", sans-serif;
+    background-color: #494646;
+    font-weight: medium;
+    width: 205px;
+    color: white;
+    margin-left: 302px;
+    position: relative;
+    top: 205px;
+    height: 40px;
+    border: 1px solid white;
+}
+.btn:active{
+    background-color: #393838;
+}
+.btn:hover{
+    text-decoration: underline;
+}
+
+.strength-indicator {
+    position: relative;
+    margin-top: 5px;
+    top:155px;
+    height: 4px;
+    width: 205px;
+    margin-left: 157px;
+    overflow: hidden;
+    border-radius: 2px;
+}
+
+.strength-bar {
+    height: 100%;
+    width: 0;
+    transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.strength-bar.weak {
+    background-color: #ff4d4d;
+}
+
+.strength-bar.medium {
+    background-color: #ffa64d;
+}
+
+.strength-bar.strong {
+    background-color: #4caf50;
+}
+} 
